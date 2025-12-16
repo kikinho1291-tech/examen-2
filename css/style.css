@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+	font-family:"Montserrat" 
+}
+:root{
+	--color-negro:#2D2D2D;
+	--colo-contenido:#898989;
+	--color-verde:#72b529;
+	--fondo-gris:#FAFAFA;
+	--fondo-clients:#F7F7F7;
+	--fondo-footer:#2c2e2e;
+	--color-footer:#888888;
+	--menu-hover:#2293D7;
+}
+header{
+	background-color: transparent;
+	padding: 20px 0;
+}
+footer{
+	background-color: var(--fondo-footer);
+	color: var(--color-footer);
+	padding: 20px 0;
+	text-align: center;
+	font-size: 13px;
+}
+
+
+#cta{
+	background-color: #72b529;
+	color: #FFF;
+	padding: 50px 0;
+	text-align: center;
+}
+#cta h2{
+	display: inline;
+	font-size: 20px;
+	letter-spacing: 1px;
+	margin-right: 20px;
+	margin-bottom: 0;
+  	vertical-align: middle;
+}
+#cta .btn{
+	font-size: 13px;
+	border-width: 2px;
+  	border-color: #ffffff;
+	background-color: transparent;
+	padding: 10px 20px;
+	color: #fff;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-weight: 400;
+}
+
+.hero{ 
+	background-image:url("../img/hero_oshine_v6.jpeg");
+	background-size: cover;
+	background-position: center;
+	background-color:rgba(0,0,0,0.50);
+	background-blend-mode: multiply;
+	padding: 18% 0;
+	color: #FFFFFF;
+
+}
+
+.hero_title{ 
+	font-size: 58px;
+	font-weight: 700;
+	padding: 0 10%;
+}
+
+.hero_body{ 
+	font-size: 20px;
+	padding: 0 10%;
+}
+
+.btn_hero_1{
+	margin-top: 2%;
+	margin-left:  10%;
+	border-radius: 20px;
+	color:#FFFFFF;
+	border-color: #FFFFFF;
+	padding: 8px 4%;
+	font-size: 20px;
+	
+}
+
+.btn_hero_2{ 
+	margin-top: 2%;
+	border: none;
+	border-radius: 20px;
+	color:#FFFFFF;
+	background-color: var(--color-verde);
+	margin-left: 2%;
+	padding: 8px 4%;
+	font-size: 20px;	
+
+}
+
+.bg-img_s2{ 
+	background-image: url("../img/corporate-woman.jpeg");
+	background-size: cover;
+	background-position: center;
+	padding: 25% 0;
+
+}
+
+.driven_img{
+	background-image: url("../img/agency-corp.jpeg");
+	background-size: cover;
+	background-position: center;
+	padding: 25% 0;
+}
+
+.driven_text{
+	padding-top: 15%;
+	padding-left: 15%;
+}
+
+.btn_drv{ 
+	margin-top: 2%;
+	border: none;
+	border-radius: 20px;
+	color:#FFFFFF;
+	background-color: var(--color-verde);
+	padding: 8px 4%;
+	font-size: 20px;
+
+}
